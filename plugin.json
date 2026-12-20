@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "encirco",
+  "version": "1.0.0",
+  "description": "Register Nigerian companies and business names with the Corporate Affairs Commission from ChatGPT. Filed by The Firm & Exists Partners, CAC-accredited agent no. 4858701.",
+  "author": {
+    "name": "Encirco",
+    "email": "hello@encir.co",
+    "url": "https://encir.co"
+  },
+  "homepage": "https://encir.co/docs/mcp/",
+  "license": "MIT",
+  "keywords": [
+    "nigeria",
+    "cac",
+    "company registration",
+    "business name",
+    "incorporation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Encirco",
+        "shortDescription": "Register businesses in Nigeria",
+        "longDescription": "Encirco registers Nigerian companies and business names with the Corporate Affairs Commission (CAC). Connect your Encirco account to check whether a name is available, start a registration as a draft, add directors and shareholders or invite them by email to add their own details on encir.co, upload signatures and passport photos, see what's still missing, answer questions from the registry and follow progress to the RC number and certificate.\n\nRegistrations are filed with the Corporate Affairs Commission (CAC), Nigeria, by The Firm & Exists Partners, CAC-accredited agent no. 4858701, serving Nigeria; Encirco prepares each filing and the accredited agent submits it.\n\nNothing is filed until you review and approve a summary. National Identification Numbers and ID documents are never collected in ChatGPT; each person adds theirs securely on encir.co. You can disconnect any time in Encirco under Settings, Connected apps.",
+        "developerName": "Surce Inc.",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Check business names",
+          "Start a registration",
+          "Invite directors",
+          "Track registrations"
+        ],
+        "websiteURL": "https://encir.co",
+        "supportURL": "https://encir.co/contact/",
+        "privacyPolicyURL": "https://encir.co/privacy/",
+        "termsOfServiceURL": "https://encir.co/terms/",
+        "defaultPrompt": [
+          "Is \"Okeke Agrotech Limited\" available as a company name in Nigeria?",
+          "Help me register a limited company in Lagos.",
+          "Where is my company registration up to?"
+        ],
+        "brandColor": "#0061FE",
+        "brandColorDark": "#4D8FFF",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      }
+    }
+  },
+  "repository": "https://github.com/bysurce/encirco-mcp"
+}
